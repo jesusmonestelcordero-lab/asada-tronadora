@@ -10,10 +10,50 @@
     <title>ASADA Tronadora</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/idiomas.css">
 
 </head>
 
 <body>
+
+
+
+<!-- PANTALLA DE BIENVENIDA ASADA TRONADORA -->
+<div id="asada-loader" class="asada-loader" role="status" aria-label="Cargando ASADA Tronadora">
+
+    <div class="asada-loader-content">
+
+        <svg class="asada-gota" viewBox="0 0 100 130" aria-hidden="true">
+            <defs>
+                <linearGradient id="gradienteAgua" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#b4f2ff"/>
+                    <stop offset="50%" stop-color="#32bfd8"/>
+                    <stop offset="100%" stop-color="#006b78"/>
+                </linearGradient>
+            </defs>
+
+            <path d="M50 5 C38 29 10 60 10 83 A40 40 0 0 0 90 83 C90 60 62 29 50 5Z"
+                  fill="url(#gradienteAgua)"/>
+
+            <path d="M32 70 C24 91 35 107 48 110"
+                  fill="none"
+                  stroke="white"
+                  stroke-width="6"
+                  stroke-linecap="round"
+                  opacity="0.75"/>
+        </svg>
+
+        <h2>ASADA TRONADORA</h2>
+        <p>Agua para nuestra comunidad</p>
+
+        <div class="asada-barra">
+            <div class="asada-progreso"></div>
+        </div>
+
+    </div>
+
+</div>
+
 
 
     <!-- ENCABEZADO -->
@@ -33,13 +73,32 @@
     <a href="servicios.html">Servicios</a>
     <a href="mision.html">Misión</a>
     <a href="vision.html">Visión</a>
-    <a href="normativas.html">Normativas</a>
-    <a href="contacto.html">Contacto</a>
+   <a href="normativas.html">Normativas</a>
+<a href="formulario.html">Formularios</a>
+<a href="contacto.html">Contacto</a>
 
 </nav>
 
-        </div>
+        
 
+           <div class="language-switch" role="group" aria-label="Idioma / Language">
+
+  <button type="button" class="language-btn"
+          data-lang="es" aria-pressed="true">
+    <img src="https://flagcdn.com/w40/cr.png"
+         alt="" width="24" height="16">
+    ES
+  </button>
+
+  <button type="button" class="language-btn"
+          data-lang="en" aria-pressed="false">
+    <img src="https://flagcdn.com/w40/us.png"
+         alt="" width="24" height="16">
+    EN
+  </button>
+
+</div>
+              </div>
     </header>
 
     <!-- CONTENIDO PRINCIPAL -->
@@ -52,14 +111,17 @@
 
         <section class="hero">
 
+
+
+
+
             <div class="container hero-content">
 
                 <p class="hero-subtitle">
-                    ASADA TRONADORA
-                </p>
+    ASADA SOMOS TODOS
+</p>
 
-               <h1>ASADA Somos Todos</h1>
-
+<h1>ASADA TRONADORA</h1>
 <p class="hero-text">
     Trabajamos para brindar un servicio de agua potable
     confiable y de calidad a la comunidad de Tronadora.
@@ -72,7 +134,7 @@
     href="https://acueductoscr.com/Recibos?provincia=2&idacueducto=10"
     target="_blank"
     rel="noopener noreferrer"
-    class="btn btn-primary"
+    class="btn btn-primary boton-recibo-superior"
 >
      Consultar mi recibo
 </a>
@@ -97,6 +159,10 @@
 
     <h3> ¿Cómo consultar su recibo de agua?</h3>
 
+    <div class="inicio-recibos-qr">
+
+    <div class="inicio-recibos-texto">
+
     <p>
         Siga estos pasos para consultar su recibo:
     </p>
@@ -107,6 +173,29 @@
         <li><strong>N.º de paja:</strong> Ingrese el número de servicio del abonado.</li>
         <li>Presione el botón de consulta para visualizar su recibo.</li>
     </ol>
+
+    <!-- BOTÓN PARA CELULARES -->
+<a href="https://acueductoscr.com/Recibos?provincia=2&idacueducto=10"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="btn btn-primary boton-recibo-movil">
+    Consultar mi recibo
+</a>
+
+        </div>
+
+    <!-- CÓDIGO QR DE CONSULTA DE RECIBOS -->
+    <div class="inicio-qr">
+        <img
+            src="img/qr-recibos.jpeg"
+            alt="Código QR para consultar recibos de agua"
+            loading="lazy"
+        >
+
+        <p>Escanee el código QR</p>
+    </div>
+
+</div>
 
 </div>
 
@@ -207,7 +296,7 @@
             <details class="faq-inicio-item">
                 <summary>¿Cómo puedo consultar mi recibo de agua?</summary>
                 <p>
-                    Ingrese al apartado de consulta de recibos,
+                    Al inicio de esta pagina web esta el apartado de consulta de recibos,
                     seleccione Guanacaste, el acueducto Tronadora
                     de Tilarán y escriba su número de paja.
                 </p>
@@ -216,30 +305,37 @@
             <details class="faq-inicio-item">
                 <summary>¿Qué hago si encuentro una fuga de agua?</summary>
                 <p>
-                    Puede reportarla desde la sección de Servicios
-                    o comunicarse al 8728-0715.
+                  Tome fotos y videos como evidencia y llene el formulario que se encuentra en Servicios o en el inicio aprete el boton REPORTAR FUGA,
+                  tambien puedes presionar este link azul 👇
                 </p>
-                <a href="servicios.html#reportar-fuga">
-                    Reportar una fuga
-                </a>
+                <p class="enlace-reporte-fuga">
+    <a href="servicios.html#reportar-fuga">
+        Reportar una fuga
+    </a>
+</p>
             </details>
 
             <details class="faq-inicio-item">
                 <summary>¿Qué debo hacer si no tengo agua en mi vivienda?</summary>
                 <p>
-                    Consulte si existe alguna interrupción programada.
+                    Verifique que la llave de paso de su propiedad este abierta,
+                    consulte si existe alguna interrupción programada.
                     Si sospecha que se trata de una avería, comuníquese
-                    con ASADA Tronadora al 8728-0715.
+                    con ASADA Tronadora en la seccion CONTACTO.
                 </p>
             </details>
 
             <details class="faq-inicio-item">
-                <summary>¿Cómo solicito una nueva conexión de agua?</summary>
-                <p>
-                    Comuníquese con la oficina de ASADA Tronadora
-                    para consultar los requisitos y el procedimiento
-                    correspondiente.
-                </p>
+                <summary>¿Conoces los pasos a seguir para la obtención de un nuevo servicio?</summary>
+              <p>
+    Para solicitar un nuevo servicio de agua potable,
+    debe contar con los siguientes requisitos:
+</p>
+
+<ul class="lista-requisitos-agua">
+    <li>Constancia de disponibilidad de servicio.</li>
+    <li>Permisos de construcción.</li>
+</ul>
             </details>
 
             <details class="faq-inicio-item">
@@ -255,8 +351,7 @@
             <details class="faq-inicio-item">
                 <summary>¿Cómo puedo contactar a la ASADA?</summary>
                 <p>
-                    Puede comunicarse con la oficina al 2693-1307
-                    o visitar nuestra sección de Contacto.
+                    Visite nuestra sección de contactos
                 </p>
                 <a href="contacto.html">Ir a Contacto</a>
             </details>
@@ -388,7 +483,7 @@
         <div class="container footer-content">
 
             <p>
-                © 2026 ASADA Tronadora
+                © 2027 ASADA Tronadora
             </p>
 
             <p>
@@ -403,8 +498,91 @@
     <!-- JAVASCRIPT -->
 
     <script src="js/script.js"></script>
+    <script src="js/traducciones.js"></script>
+
+
+<!-- BOTÓN FLOTANTE DE WHATSAPP -->
+<a
+  href="https://wa.me/50687280715?text=Hola%2C%20necesito%20informaci%C3%B3n%20de%20ASADA%20Tronadora."
+  class="whatsapp-flotante"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Contactar a ASADA Tronadora por WhatsApp"
+  title="Escríbanos por WhatsApp"
+>
+  <svg viewBox="0 0 32 32" aria-hidden="true">
+    <path fill="currentColor" d="M16 .8A15.2 15.2 0 0 0 2.9 23.7L.8 31.2l7.7-2A15.2 15.2 0 1 0 16 .8Zm0 27.6c-2.3 0-4.6-.6-6.5-1.8l-.5-.3-4.5 1.2 1.2-4.4-.3-.5A12.5 12.5 0 1 1 16 28.4Zm6.9-9.4c-.4-.2-2.2-1.1-2.6-1.2-.3-.1-.6-.2-.8.2-.3.4-1 1.2-1.2 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7.4-.7c.1-.2 0-.5 0-.7l-1.2-2.9c-.3-.7-.6-.6-.8-.6h-.7c-.3 0-.7.1-1.1.5-.4.4-1.4 1.4-1.4 3.3s1.4 3.8 1.6 4.1c.2.3 2.7 4.2 6.6 5.8.9.4 1.6.6 2.1.7.9.3 1.8.2 2.5.1.8-.1 2.2-.9 2.5-1.8.3-.9.3-1.7.2-1.8-.1-.2-.4-.3-.8-.5Z"/>
+  </svg>
+</a>
+
+
+
+<!-- SONIDO RELAJANTE DEL AGUA -->
+<audio id="sonidoAgua" src="audio/audio/agua-relajante.mp3" loop preload="none"></audio>
+
+<button id="botonAgua" type="button" aria-label="Activar sonido del agua" title="Activar sonido del agua">
+  🎵
+</button>
+
+<style>
+  #botonAgua {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #006d77;
+    color: white;
+    border: 2px solid white;
+    font-size: 26px;
+    cursor: pointer;
+    z-index: 9999;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s, background 0.3s;
+  }
+
+  #botonAgua:hover {
+    transform: scale(1.1);
+  }
+
+  #botonAgua.activo {
+    background: #00a896;
+  }
+</style>
+
+<script>
+  (() => {
+    const audio = document.getElementById("sonidoAgua");
+    const boton = document.getElementById("botonAgua");
+
+    boton.addEventListener("click", async () => {
+      if (audio.paused) {
+        try {
+          audio.volume = 0.35;
+          await audio.play();
+          boton.textContent = "🔊";
+          boton.classList.add("activo");
+          boton.setAttribute("aria-label", "Silenciar sonido del agua");
+          boton.title = "Silenciar sonido del agua";
+        } catch (error) {
+          console.error("No se pudo reproducir el sonido:", error);
+        }
+      } else {
+        audio.pause();
+        boton.textContent = "🎵";
+        boton.classList.remove("activo");
+        boton.setAttribute("aria-label", "Activar sonido del agua");
+        boton.title = "Activar sonido del agua";
+      }
+    });
+  })();
+</script>
+
+
 
 </body>
+
 
 </html>
 

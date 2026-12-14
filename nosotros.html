@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -8,47 +9,61 @@
     <title>Nosotros | ASADA Tronadora</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/idiomas.css">
 </head>
 
 <body>
 
 <header class="header">
-
     <div class="container header-container">
 
         <a href="index.html" class="logo">
-            <img src="img/ASADA.png"
-                 alt="Logo ASADA Tronadora">
+            <img src="img/ASADA.png" alt="Logo ASADA Tronadora">
         </a>
 
-        
+        <nav class="nav">
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="mision.html">Misión</a>
+            <a href="vision.html">Visión</a>
+         <a href="normativas.html">Normativas</a>
+<a href="formulario.html">Formularios</a>
+<a href="contacto.html">Contacto</a>
+        </nav>
 
+        <!-- SELECTOR DE IDIOMAS -->
+       <div class="language-switch" role="group" aria-label="Idioma / Language">
 
-<nav class="nav">
-    <a href="index.html">Inicio</a>
-    <a href="nosotros.html">Nosotros</a>
-    <a href="servicios.html">Servicios</a>
-    <a href="mision.html">Misión</a>
-    <a href="vision.html">Visión</a>
-    <a href="normativas.html">Normativas</a>
-    <a href="contacto.html">Contacto</a>
-</nav>
+  <button type="button"
+          class="language-btn"
+          data-lang="es"
+          aria-pressed="true">
+    <img src="https://flagcdn.com/w40/cr.png"
+         alt="" width="24" height="16">
+    ES
+  </button>
 
+  <button type="button"
+          class="language-btn"
+          data-lang="en"
+          aria-pressed="false">
+    <img src="https://flagcdn.com/w40/us.png"
+         alt="" width="24" height="16">
+    EN
+  </button>
 
-
+</div>
 
     </div>
-
 </header>
-
 
 <main>
 
     <!-- ENCABEZADO -->
-
-    <section class="page-header">
-
-        <div class="container">
+  <!-- ENCABEZADO -->
+<section class="page-header">
+    <div class="container">
 
             <p>ASADA TRONADORA</p>
 
@@ -60,24 +75,16 @@
             </span>
 
         </div>
-
     </section>
 
-
     <!-- SOBRE NOSOTROS -->
-
     <section class="section">
-
         <div class="container">
 
             <div class="section-title">
-
                 <p>QUIÉNES SOMOS</p>
-
                 <h2>Comprometidos con nuestra comunidad</h2>
-
             </div>
-
 
             <div class="about-content">
 
@@ -107,7 +114,6 @@
 
                 </div>
 
-
                 <div class="about-card">
 
                     <div class="card-icon">🏆</div>
@@ -123,123 +129,279 @@
                 </div>
 
             </div>
-
         </div>
-
     </section>
 
 
-    <!-- RECONOCIMIENTOS -->
+<!-- NUESTRA HISTORIA -->
+<section class="section historia-asada">
+    <div class="container">
 
-    <section class="section section-light">
+        <div class="section-title">
+            <p>NUESTROS ORÍGENES</p>
+            <h2>Nuestra historia</h2>
+        </div>
 
-        <div class="container">
+        <div class="historia-contenido">
 
-            <div class="section-title">
+            <div class="historia-fechas">
 
-                <p>NUESTROS RECONOCIMIENTOS</p>
+                <div class="historia-fecha">
+                    <strong>1976</strong>
+                    <span>Creación del acueducto</span>
+                </div>
 
-                <h2>Sello Regulatorio de Calidad</h2>
+                <div class="historia-fecha">
+                    <strong>2001</strong>
+                    <span>Constitución de la ASADA</span>
+                </div>
+
+                <div class="historia-fecha">
+                    <strong>80</strong>
+                    <span>Personas fundadoras</span>
+                </div>
+
+            </div>
+
+            <div class="historia-texto">
 
                 <p>
-                    Nos enorgullece haber obtenido este reconocimiento
-                    en dos períodos, reflejando nuestro compromiso
-                    con la calidad y la mejora continua del servicio.
+                    El acueducto de Tronadora cuenta con aproximadamente
+                    50 años de funcionamiento. Fue creado a inicios de
+                    1976 por el Instituto Costarricense de Electricidad
+                    (ICE), durante el proceso de reubicación de la
+                    comunidad debido al proyecto hidroeléctrico del
+                    embalse Arenal.
+                </p>
+
+                <p>
+                    Inicialmente, el acueducto fue entregado a la
+                    Asociación de Desarrollo Integral de Tronadora.
+                    Posteriormente, el 12 de agosto de 2001, mediante
+                    una Asamblea General Ordinaria, se constituyó
+                    formalmente la asociación, contando con 80 personas
+                    fundadoras que asistieron a dicha asamblea.
+                </p>
+
+                <p>
+                    Desde entonces, la organización se denominó
+                    Asociación Administradora del Acueducto y
+                    Alcantarillado Sanitario de Tronadora.
                 </p>
 
             </div>
 
+        </div>
 
-            <div class="awards-grid reconocimientos-destacados"></div>
-
-                <!-- SELLO 2026 - 2027 -->
-
-                <article class="award-card">
-
-                    <img
-                        src="img/sello-calidad-2026.jpeg"
-                        alt="Sello Regulatorio de Calidad 2026-2027 de ASADA Tronadora"
-                    >
-
-                    <div class="award-info">
-
-                        <h3>
-                            Sello Regulatorio de Calidad
-                            2026-2027
-                        </h3>
-
-                        <p>
-                            La Autoridad Reguladora de los Servicios
-                            Públicos (ARESEP) otorgó a la ASADA de
-                            Tronadora el reconocimiento del Sello
-                            Regulatorio de Calidad para el período
-                            2026-2027.
-                        </p>
-
-                        <p>
-                            Este reconocimiento fue otorgado el
-                            27 de agosto de 2026.
-                        </p>
-
-                    </div>
-
-                </article>
+    </div>
+</section>
 
 
-                <!-- SELLO 2024 - 2025 -->
+    <!-- RECONOCIMIENTOS -->
+    
+<!-- RECONOCIMIENTOS -->
+<section class="section section-light">
+    <div class="container">
 
-                <article class="award-card">
+        <div class="section-title">
 
-                    <img
-                        src="img/sello-calidad-2024.jpeg"
-                        alt="Sello Regulatorio de Calidad 2024-2025 de ASADA Tronadora"
-                    >
+            <p>NUESTROS RECONOCIMIENTOS</p>
 
-                    <div class="award-info">
+            <h2>Sello Regulatorio de Calidad</h2>
 
-                        <h3>
-                            Sello Regulatorio de Calidad
-                            2024-2025
-                        </h3>
-
-                        <p>
-                            La ASADA de Tronadora también recibió
-                            el Sello Regulatorio de Calidad para
-                            el período 2024-2025.
-                        </p>
-
-                        <p>
-                            Este reconocimiento fue otorgado el
-                            17 de octubre de 2024.
-                        </p>
-
-                    </div>
-
-                </article>
-
-            </div>
+            <p>
+                Nos enorgullece haber obtenido este reconocimiento
+                en tres períodos, reflejando nuestro compromiso
+                con la calidad y la mejora continua del servicio.
+            </p>
 
         </div>
 
-    </section>
+        <div class="awards-grid reconocimientos-destacados">
 
-<footer class="footer">
+            <!-- SELLO 2026 - 2027 -->
+            <article class="award-card">
 
-    <div class="container footer-content">
+                <img
+                    src="img/sello-calidad-2026.jpeg"
+                    alt="Sello Regulatorio de Calidad 2026-2027 de ASADA Tronadora"
+                >
 
-        <p>© 2026 ASADA Tronadora</p>
+                <div class="award-info">
 
-        <p>
-            Tronadora, Tilarán, Guanacaste, Costa Rica
-        </p>
+                    <h3>Sello Regulatorio de Calidad 2026-2027</h3>
+
+                    <p>
+                        La Autoridad Reguladora de los Servicios
+                        Públicos (ARESEP) otorgó a la ASADA de
+                        Tronadora el reconocimiento del Sello
+                        Regulatorio de Calidad para el período
+                        2026-2027.
+                    </p>
+
+                    <p>
+                        Este reconocimiento fue otorgado el
+                        27 de agosto de 2026.
+                    </p>
+
+                </div>
+            </article>
+
+            <!-- SELLO 2025 - 2026 -->
+            <article class="award-card">
+
+                <img
+                    src="img/n.jpeg"
+                    alt="Sello Regulatorio de Calidad 2025-2026 de ASADA Tronadora"
+                >
+
+                <div class="award-info">
+
+                    <h3>Sello Regulatorio de Calidad 2025-2026</h3>
+
+                    <p>
+                        La Autoridad Reguladora de los Servicios
+                        Públicos (ARESEP) otorgó a la ASADA de
+                        Tronadora el Sello Regulatorio de Calidad
+                        para el período 2025-2026, en reconocimiento
+                        al cumplimiento de los requisitos
+                        regulatorios establecidos.
+                    </p>
+
+                    <p>
+                        Este reconocimiento fue otorgado el
+                        21 de agosto de 2025.
+                    </p>
+
+                </div>
+            </article>
+
+            <!-- SELLO 2024 - 2025 -->
+            <article class="award-card">
+
+                <img
+                    src="img/sello-calidad-2024.jpeg"
+                    alt="Sello Regulatorio de Calidad 2024-2025 de ASADA Tronadora"
+                >
+
+                <div class="award-info">
+
+                    <h3>Sello Regulatorio de Calidad 2024-2025</h3>
+
+                    <p>
+                        La ASADA de Tronadora también recibió
+                        el Sello Regulatorio de Calidad para
+                        el período 2024-2025.
+                    </p>
+
+                    <p>
+                        Este reconocimiento fue otorgado el
+                        17 de octubre de 2024.
+                    </p>
+
+                </div>
+            </article>
+
+        </div>
 
     </div>
+</section>
 
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-content">
+
+        <p>© 2027 ASADA Tronadora</p>
+
+        <p>Tronadora, Tilarán, Guanacaste, Costa Rica</p>
+
+    </div>
 </footer>
 
-
 <script src="js/script.js"></script>
+<script src="js/traducciones.js"></script>
+
+<a
+  href="https://wa.me/50687280715?text=Hola%2C%20necesito%20informaci%C3%B3n%20de%20ASADA%20Tronadora."
+  class="whatsapp-flotante"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Contactar a ASADA Tronadora por WhatsApp"
+  title="Escríbanos por WhatsApp"
+>
+  <svg viewBox="0 0 32 32" aria-hidden="true">
+    <path fill="currentColor" d="M16 .8A15.2 15.2 0 0 0 2.9 23.7L.8 31.2l7.7-2A15.2 15.2 0 1 0 16 .8Zm0 27.6c-2.3 0-4.6-.6-6.5-1.8l-.5-.3-4.5 1.2 1.2-4.4-.3-.5A12.5 12.5 0 1 1 16 28.4Zm6.9-9.4c-.4-.2-2.2-1.1-2.6-1.2-.3-.1-.6-.2-.8.2-.3.4-1 1.2-1.2 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7.4-.7c.1-.2 0-.5 0-.7l-1.2-2.9c-.3-.7-.6-.6-.8-.6h-.7c-.3 0-.7.1-1.1.5-.4.4-1.4 1.4-1.4 3.3s1.4 3.8 1.6 4.1c.2.3 2.7 4.2 6.6 5.8.9.4 1.6.6 2.1.7.9.3 1.8.2 2.5.1.8-.1 2.2-.9 2.5-1.8.3-.9.3-1.7.2-1.8-.1-.2-.4-.3-.8-.5Z"/>
+  </svg>
+</a>
+
+
+<!-- SONIDO RELAJANTE DEL AGUA -->
+<audio id="sonidoAgua" src="audio/audio/agua-relajante.mp3" loop preload="none"></audio>
+
+<button id="botonAgua" type="button" aria-label="Activar sonido del agua" title="Activar sonido del agua">
+  🎵
+</button>
+
+<style>
+  #botonAgua {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #006d77;
+    color: white;
+    border: 2px solid white;
+    font-size: 26px;
+    cursor: pointer;
+    z-index: 9999;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s, background 0.3s;
+  }
+
+  #botonAgua:hover {
+    transform: scale(1.1);
+  }
+
+  #botonAgua.activo {
+    background: #00a896;
+  }
+</style>
+
+<script>
+  (() => {
+    const audio = document.getElementById("sonidoAgua");
+    const boton = document.getElementById("botonAgua");
+
+    boton.addEventListener("click", async () => {
+      if (audio.paused) {
+        try {
+          audio.volume = 0.35;
+          await audio.play();
+          boton.textContent = "🔊";
+          boton.classList.add("activo");
+          boton.setAttribute("aria-label", "Silenciar sonido del agua");
+          boton.title = "Silenciar sonido del agua";
+        } catch (error) {
+          console.error("No se pudo reproducir el sonido:", error);
+        }
+      } else {
+        audio.pause();
+        boton.textContent = "🎵";
+        boton.classList.remove("activo");
+        boton.setAttribute("aria-label", "Activar sonido del agua");
+        boton.title = "Activar sonido del agua";
+      }
+    });
+  })();
+</script>
+
+
+
+
 
 </body>
-
 </html>

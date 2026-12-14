@@ -10,7 +10,29 @@
     <title>Servicios | ASADA Tronadora</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/idiomas.css">
 
+<style>
+/* Proyectos ASADA: estilos exclusivos de esta sección */
+.proyectos-asada{background:linear-gradient(135deg,#eaf6f5,#fff)}
+.proyectos-asada .section-title>p:last-child{max-width:720px;margin:16px auto;color:#58747e;letter-spacing:normal;text-transform:none;font-weight:400}
+.proyectos-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch}
+.proyecto-card{background:#fff;border:1px solid #d4e5e6;border-radius:18px;padding:36px 24px;text-align:center;box-shadow:0 5px 18px #006d7709;transition:transform .35s,box-shadow .35s,border-color .35s}
+.proyecto-card:hover{transform:translateY(-7px);box-shadow:0 12px 25px #006d7725;border-color:#008c95}
+.proyecto-icono{width:112px;height:112px;margin:0 auto 24px;background:#e4f5f4;border-radius:28px;display:flex;align-items:center;justify-content:center}
+.proyecto-icono svg{width:76px;height:76px;stroke:#007985;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.proyecto-card h3{font-size:22px;line-height:1.4;color:#163b40;margin:0 0 14px}
+.proyecto-card p{font-size:16px;color:#58747e;line-height:1.8;margin:0}
+.proyecto-linea{width:38px;height:3px;background:#009b9d;margin:18px auto;border-radius:8px}
+.proyecto-gota{animation:asada-flotar 2.8s ease-in-out infinite}
+.proyecto-flujo{stroke-dasharray:5 6;animation:asada-flujo 1.2s linear infinite}
+.proyecto-hojas{transform-origin:30px 49px;animation:asada-hojas 3s ease-in-out infinite}
+@keyframes asada-flotar{50%{transform:translateY(-6px)}}
+@keyframes asada-flujo{to{stroke-dashoffset:-22}}
+@keyframes asada-hojas{50%{transform:rotate(7deg)}}
+@media(max-width:760px){.proyectos-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.proyectos-asada *{animation:none!important;transition:none!important}}
+</style>
 </head>
 
 <body>
@@ -34,9 +56,33 @@
     <a href="servicios.html">Servicios</a>
     <a href="mision.html">Misión</a>
     <a href="vision.html">Visión</a>
-    <a href="normativas.html">Normativas</a>
-    <a href="contacto.html">Contacto</a>
+  <a href="normativas.html">Normativas</a>
+<a href="formulario.html">Formularios</a>
+<a href="contacto.html">Contacto</a>
 </nav>
+
+        <div class="language-switch" role="group" aria-label="Idioma / Language">
+
+  <button type="button"
+          class="language-btn"
+          data-lang="es"
+          aria-pressed="true">
+    <img src="https://flagcdn.com/w40/cr.png"
+         alt="" width="24" height="16">
+    ES
+  </button>
+
+  <button type="button"
+          class="language-btn"
+          data-lang="en"
+          aria-pressed="false">
+    <img src="https://flagcdn.com/w40/us.png"
+         alt="" width="24" height="16">
+    EN
+  </button>
+
+</div>
+
 
 
 
@@ -74,207 +120,125 @@
         </section>
 
 
-        <!-- SERVICIOS -->
+        <!-- PROYECTOS -->
+<section class="section proyectos-asada">
+<div class="container">
+<div class="section-title"><p>ASADA TRONADORA</p><h2>Proyectos</h2><p>Trabajamos por el desarrollo sostenible y el mejoramiento del servicio de agua potable de nuestra comunidad.</p></div>
+<div class="proyectos-grid">
+<article class="proyecto-card">
+<div class="proyecto-icono"><svg viewBox="0 0 64 64" aria-hidden="true"><g class="proyecto-gota"><path d="M32 6C26 17 15 28 15 39a17 17 0 0 0 34 0C49 28 38 17 32 6Z" fill="#b5e6ee"/><path d="M22 38q-1 9 8 12"/></g></svg></div>
+<h3>Mejoramiento del sistema de agua potable</h3><div class="proyecto-linea" aria-hidden="true"></div><p>Fortalecimiento de la infraestructura para brindar un servicio confiable y de calidad.</p>
+</article>
+<article class="proyecto-card">
+<div class="proyecto-icono"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 15h24v24h24v14H18V29H8Z" fill="#b5e6ee"/><path d="M8 12v20M56 36v20"/><path d="M15 22h10v24h25" class="proyecto-flujo"/><path d="M39 12h15M46.5 5v14"/></svg></div>
+<h3>Ampliación de la red de distribución</h3><div class="proyecto-linea" aria-hidden="true"></div><p>Desarrollo y mejoramiento de las redes de distribución de agua potable.</p>
+</article>
+<article class="proyecto-card">
+<div class="proyecto-icono"><svg viewBox="0 0 64 64" aria-hidden="true"><g class="proyecto-hojas"><path d="M31 49V25" stroke="#388d68"/><path d="M31 35Q7 35 9 12Q32 11 31 35Z" fill="#b5dfc7" stroke="#388d68"/><path d="M31 28Q31 6 54 8Q55 30 31 28Z" fill="#91d2b0" stroke="#388d68"/></g><path d="M7 51q6-5 12 0t12 0t12 0t14 0M7 58q6-5 12 0t12 0t12 0t14 0"/></svg></div>
+<h3>Protección del recurso hídrico</h3><div class="proyecto-linea" aria-hidden="true"></div><p>Conservación de las nacientes y protección de nuestros recursos naturales.</p>
+</article>
+</div></div></section>
 
-        <section class="section">
+<!-- FECHAS IMPORTANTES -->
+<section class="section fechas-asada">
+    <div class="container">
 
-            <div class="container">
+        <div class="section-title">
+            <p>INFORMACIÓN IMPORTANTE</p>
+            <h2>Fechas importantes para nuestros usuarios</h2>
+            <p>Conozca las fechas correspondientes al servicio de agua potable.</p>
+        </div>
 
-                <div class="section-title">
+        <div class="fechas-asada-grid">
 
-                    <p>
-                        SERVICIOS
-                    </p>
+            <!-- LECTURAS -->
+            <article class="fecha-asada-card">
+                <div class="fecha-asada-icono">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <circle cx="12" cy="12" r="9"/>
+                        <path d="M12 12l4-5M5 12h2M12 5v2M17 12h2"/>
+                        <circle cx="12" cy="12" r="1.5"/>
+                    </svg>
+                </div>
+                <h3>Lectura de hidrómetros</h3>
+                <div class="fecha-asada-numero">15</div>
+                <p>A partir del día 15 de cada mes, únicamente en días hábiles.</p>
+            </article>
 
-                    <h2>
-                        ¿Qué hacemos?
-                    </h2>
+            <!-- PUESTA A COBRO -->
+            <article class="fecha-asada-card">
+                <div class="fecha-asada-icono">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <rect x="5" y="3" width="14" height="18" rx="2"/>
+                        <path d="M8 7h8M8 11h8M8 15h8M8 18h4"/>
+                    </svg>
+                </div>
+                <h3>Puesta a cobro</h3>
+                <div class="fecha-asada-numero">18 – 21</div>
+                <p>Entre el 18 y el 21 de cada mes.</p>
+            </article>
 
+            <!-- VENCIMIENTO -->
+            <article class="fecha-asada-card">
+                <div class="fecha-asada-icono">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <rect x="3" y="5" width="18" height="16" rx="2"/>
+                        <path d="M7 2v6M17 2v6M3 10h18M8 15h2M14 15h2"/>
+                    </svg>
+                </div>
+                <h3>Fecha de vencimiento</h3>
+                <div class="fecha-asada-numero">05</div>
+                <p>Quinto día de cada mes.</p>
+            </article>
+
+            <!-- SUSPENSIÓN -->
+            <article class="fecha-asada-card">
+                <div class="fecha-asada-icono">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <circle cx="12" cy="12" r="9"/>
+                        <path d="M12 6v7"/>
+                        <circle cx="12" cy="17" r="0.8" fill="currentColor"/>
+                    </svg>
+                </div>
+                <h3>Suspensión por morosidad</h3>
+                <div class="fecha-asada-numero">06</div>
+                <p>Día posterior a la fecha de vencimiento.</p>
+            </article>
+
+        </div>
+
+        <!-- AVISO IMPORTANTE -->
+        <div class="fechas-asada-aviso">
+
+            <h3>Evite cobros adicionales</h3>
+
+            <p>Recuerde realizar el pago de su recibo dentro del plazo establecido.</p>
+
+            <div class="fechas-asada-costos">
+
+                <div>
+                    <h4>Corte del servicio</h4>
+                    <strong>₡4.525</strong>
+                    <span>+ IVA</span>
                 </div>
 
+                <div>
+                    <h4>Reconexión del servicio</h4>
+                    <strong>₡4.525</strong>
+                    <span>+ IVA</span>
+                </div>
 
-                <div class="services-grid">
+            </div>
 
-    <!-- AGUA POTABLE -->
+        </div>
 
-    <article class="service-card">
-
-        <img
-            src="img/asada.jpg"
-            alt="Sistema de abastecimiento de agua potable de ASADA Tronadora"
-            class="service-image"
-        >
-
-        <div class="service-icon">💧</div>
-
-        <h3>Agua potable</h3>
-
-        <p>
-            Brindamos el servicio de abastecimiento de agua potable
-            a los usuarios de la comunidad de Tronadora.
-        </p>
-
-    </article>
-
-
-    <!-- MANTENIMIENTO -->
-
-    <article class="service-card">
-
-        <img
-            src="img/manteni.jpg"
-            alt="Mantenimiento de la red de agua potable"
-            class="service-image"
-        >
-
-        <div class="service-icon">🔧</div>
-
-        <h3>Mantenimiento</h3>
-
-        <p>
-            Realizamos labores de mantenimiento para contribuir
-            al buen funcionamiento del sistema de agua potable.
-        </p>
-
-    </article>
-
-
-    <!-- GESTIÓN DEL SERVICIO -->
-
-    <article class="service-card">
-
-        <img
-            src="img/Gestion.jpeg"
-            alt="Gestión del servicio de ASADA Tronadora"
-            class="service-image"
-        >
-
-        <div class="service-icon">📋</div>
-
-        <h3>Gestión del servicio</h3>
-
-        <p>
-            Administramos la información relacionada con los
-            usuarios y el servicio de agua potable.
-        </p>
-
-    </article>
-
-
-    <!-- ATENCIÓN A USUARIOS -->
-
-    <article class="service-card">
-
-        <img
-            src="img/comunidad.jpeg"
-            alt="Atención a usuarios de ASADA Tronadora"
-            class="service-image"
-        >
-
-        <div class="service-icon">📢</div>
-
-        <h3>Atención a usuarios</h3>
-
-        <p>
-            Brindamos atención a los usuarios para recibir consultas,
-            solicitudes y reportes relacionados con el servicio.
-        </p>
-
-    </article>
-
-
-    <!-- ATENCIÓN DE AVERÍAS -->
-
-    <article class="service-card">
-
-        <img
-            src="img/averias.jpeg"
-            alt="Atención de averías en la red de agua potable"
-            class="service-image"
-        >
-
-        <div class="service-icon">🛠️</div>
-
-        <h3>Atención de averías</h3>
-
-        <p>
-            Recibimos y atendemos reportes relacionados con problemas
-            o interrupciones del servicio.
-        </p>
-
-    </article>
-
-
-    <!-- PROTECCIÓN DEL RECURSO HÍDRICO -->
-
-    <article class="service-card">
-
-        <img
-            src="img/proteccionismo .jpeg"
-            alt="Protección del recurso hídrico de ASADA Tronadora"
-            class="service-image"
-        >
-
-        <div class="service-icon">🌱</div>
-
-        <h3>Protección del recurso hídrico</h3>
-
-        <p>
-            Promovemos el cuidado y uso responsable del agua
-            como recurso fundamental para nuestra comunidad.
-        </p>
-
-    </article>
-
-    <!-- NUEVAS CONEXIONES -->
-
-<article class="service-card">
-
-    <img
-        src="img/instalaciones.jpeg"
-        alt="Instalación de conexiones de agua potable"
-        class="service-image"
-    >
-
-    <div class="service-icon">🚰</div>
-
-    <h3>Nuevas conexiones</h3>
-
-    <p>
-        Brindamos información y orientación sobre
-        las solicitudes de nuevas conexiones al
-        sistema de agua potable.
-    </p>
-
-</article>
-
-
-<!-- USO RESPONSABLE DEL AGUA -->
-
-<article class="service-card">
-
-    <img
-        src="img/uso responsable.jpg"
-        alt="Uso responsable del agua"
-        class="service-image"
-    >
-
-    <div class="service-icon">💦</div>
-
-    <h3>Uso responsable del agua</h3>
-
-    <p>
-        Promovemos buenas prácticas para el ahorro,
-        cuidado y aprovechamiento responsable
-        del agua en nuestra comunidad.
-    </p>
-
-
-</article>
-
-</div>
-</div>
+    </div>
 </section>
+
+<!-- FIN DE FECHAS IMPORTANTES -->
+
+
+
 
 <!-- CONSULTA DE RECIBOS -->
 
@@ -291,6 +255,9 @@
                     Consulte sus recibos de agua potable y
                     verifique el monto que debe pagar por su servicio.
                 </p>
+
+                <div class="recibos-con-qr">
+    <div class="recibos-instrucciones">
 
                 <h4>Pasos para consultar su recibo:</h4>
 
@@ -311,6 +278,21 @@
         Presione el botón de consulta para visualizar su recibo.
     </li>
 </ol>
+
+
+    </div>
+
+    <!-- CÓDIGO QR PARA CONSULTAR RECIBOS -->
+    <div class="recibos-qr">
+        <img
+            src="img/qr-recibos.jpeg"
+            alt="Código QR para consultar recibos de agua de ASADA Tronadora"
+            loading="lazy"
+        >
+        <p>Escanee el código QR</p>
+    </div>
+</div>
+
 
                 <a
                     href="https://acueductoscr.com/Recibos?provincia=2&idacueducto=10"
@@ -341,7 +323,7 @@
         </div>
 
         <p class="fugas-intro">
-            ¿Detectó una fuga de agua en la comunidad?
+            ¿Detectó una fuga de agua en la comunidad? Tome fotos, videos y 
             Complete el siguiente formulario para preparar
             un reporte y enviarlo por WhatsApp a la ASADA Tronadora.
         </p>
@@ -374,6 +356,29 @@
             <form id="formularioFugas" class="fugas-formulario">
 
                 <h3>Formulario de reporte</h3>
+
+
+
+
+<!-- NÚMERO DE PAJA -->
+<div class="fugas-campo">
+
+    <label for="numeroPaja">
+        Número de paja *
+    </label>
+
+    <input
+        type="text"
+        id="numeroPaja"
+        name="numeroPaja"
+        placeholder="Ejemplo: 1234"
+        inputmode="numeric"
+        required
+    >
+
+</div>
+
+
 
                 <div class="fugas-campo">
                     <label for="fugaNombre">Nombre completo *</label>
@@ -498,7 +503,7 @@
         <div class="container footer-content">
 
             <p>
-                © 2026 ASADA Tronadora
+                © 2027 ASADA Tronadora
             </p>
 
             <p>
@@ -513,6 +518,8 @@
     <!-- JAVASCRIPT -->
 
     <script src="js/script.js"></script>
+    <script src="js/traducciones.js"></script>
+    <script src="js/servicios-extra.js"></script>
 
 
 
@@ -521,7 +528,7 @@ document.getElementById("formularioFugas")
     .addEventListener("submit", function(evento) {
 
     evento.preventDefault();
-
+const numeroPaja = document.getElementById("numeroPaja").value.trim();
     const nombre = document.getElementById("fugaNombre").value.trim();
     const telefono = document.getElementById("fugaTelefono").value.trim();
     const barrio = document.getElementById("fugaBarrio").value.trim();
@@ -530,16 +537,36 @@ document.getElementById("formularioFugas")
     const urgencia = document.getElementById("fugaUrgencia").value;
     const mapa = document.getElementById("fugaMapa").value.trim();
 
-    const mensaje =
-        "REPORTE DE FUGA - ASADA TRONADORA\n\n" +
-        "Nombre: " + nombre + "\n" +
-        "Teléfono: " + telefono + "\n" +
-        "Barrio o sector: " + barrio + "\n" +
-        "Ubicación: " + ubicacion + "\n" +
-        "Descripción: " + descripcion + "\n" +
-        "Urgencia indicada: " + urgencia + "\n" +
-        (mapa ? "Google Maps: " + mapa + "\n" : "") +
-        "\nEnviado desde el formulario de la página web.";
+    // El texto enviado por WhatsApp respeta el idioma seleccionado.
+    const en = document.documentElement.lang === "en";
+    const niveles = {
+        "No determinado": "Not sure",
+        "Bajo": "Low",
+        "Medio": "Medium",
+        "Alto": "High"
+    };
+    const urgenciaTexto = en ? (niveles[urgencia] || urgencia) : urgencia;
+    const mensaje = en
+    ? "WATER LEAK REPORT - ASADA TRONADORA\n\n" +
+      "Water Service Number: " + numeroPaja + "\n" +
+      "Name: " + nombre + "\n" +
+      "Phone: " + telefono + "\n" +
+          "Neighborhood or sector: " + barrio + "\n" +
+          "Location: " + ubicacion + "\n" +
+          "Description: " + descripcion + "\n" +
+          "Reported urgency: " + urgenciaTexto + "\n" +
+          (mapa ? "Google Maps: " + mapa + "\n" : "") +
+          "\nSent from the website form."
+            : "REPORTE DE FUGA - ASADA TRONADORA\n\n" +
+      "Número de paja: " + numeroPaja + "\n" +
+      "Nombre: " + nombre + "\n" +
+      "Teléfono: " + telefono + "\n" +
+          "Barrio o sector: " + barrio + "\n" +
+          "Ubicación: " + ubicacion + "\n" +
+          "Descripción: " + descripcion + "\n" +
+          "Urgencia indicada: " + urgenciaTexto + "\n" +
+          (mapa ? "Google Maps: " + mapa + "\n" : "") +
+          "\nEnviado desde el formulario de la página web.";
 
     const numero = "50687280715";
 
@@ -550,6 +577,87 @@ document.getElementById("formularioFugas")
     window.location.href = enlace;
 });
 </script>
+
+
+
+<a
+  href="https://wa.me/50687280715?text=Hola%2C%20necesito%20informaci%C3%B3n%20de%20ASADA%20Tronadora."
+  class="whatsapp-flotante"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Contactar a ASADA Tronadora por WhatsApp"
+  title="Escríbanos por WhatsApp"
+>
+  <svg viewBox="0 0 32 32" aria-hidden="true">
+    <path fill="currentColor" d="M16 .8A15.2 15.2 0 0 0 2.9 23.7L.8 31.2l7.7-2A15.2 15.2 0 1 0 16 .8Zm0 27.6c-2.3 0-4.6-.6-6.5-1.8l-.5-.3-4.5 1.2 1.2-4.4-.3-.5A12.5 12.5 0 1 1 16 28.4Zm6.9-9.4c-.4-.2-2.2-1.1-2.6-1.2-.3-.1-.6-.2-.8.2-.3.4-1 1.2-1.2 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7.4-.7c.1-.2 0-.5 0-.7l-1.2-2.9c-.3-.7-.6-.6-.8-.6h-.7c-.3 0-.7.1-1.1.5-.4.4-1.4 1.4-1.4 3.3s1.4 3.8 1.6 4.1c.2.3 2.7 4.2 6.6 5.8.9.4 1.6.6 2.1.7.9.3 1.8.2 2.5.1.8-.1 2.2-.9 2.5-1.8.3-.9.3-1.7.2-1.8-.1-.2-.4-.3-.8-.5Z"/>
+  </svg>
+</a>
+
+
+<!-- SONIDO RELAJANTE DEL AGUA -->
+<audio id="sonidoAgua" src="audio/audio/agua-relajante.mp3" loop preload="none"></audio>
+
+<button id="botonAgua" type="button" aria-label="Activar sonido del agua" title="Activar sonido del agua">
+  🎵
+</button>
+
+<style>
+  #botonAgua {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #006d77;
+    color: white;
+    border: 2px solid white;
+    font-size: 26px;
+    cursor: pointer;
+    z-index: 9999;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s, background 0.3s;
+  }
+
+  #botonAgua:hover {
+    transform: scale(1.1);
+  }
+
+  #botonAgua.activo {
+    background: #00a896;
+  }
+</style>
+
+<script>
+  (() => {
+    const audio = document.getElementById("sonidoAgua");
+    const boton = document.getElementById("botonAgua");
+
+    boton.addEventListener("click", async () => {
+      if (audio.paused) {
+        try {
+          audio.volume = 0.35;
+          await audio.play();
+          boton.textContent = "🔊";
+          boton.classList.add("activo");
+          boton.setAttribute("aria-label", "Silenciar sonido del agua");
+          boton.title = "Silenciar sonido del agua";
+        } catch (error) {
+          console.error("No se pudo reproducir el sonido:", error);
+        }
+      } else {
+        audio.pause();
+        boton.textContent = "🎵";
+        boton.classList.remove("activo");
+        boton.setAttribute("aria-label", "Activar sonido del agua");
+        boton.title = "Activar sonido del agua";
+      }
+    });
+  })();
+</script>
+
+
+
 
 
 </body>

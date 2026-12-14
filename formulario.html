@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formularios descargables | ASADA Tronadora</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/idiomas.css">
+<style>
+/* Solo estilos de formularios: no modifica las otras páginas */
+.forms-hero{background:linear-gradient(115deg,#e9f8f9,#fff);padding:70px 20px 58px;text-align:center}
+.forms-hero .forms-kicker{color:#007b89;font-size:13px;font-weight:800;letter-spacing:.2em;margin:0 0 20px}
+.forms-hero h1{font-size:clamp(32px,5vw,52px);line-height:1.15;color:#143c40;margin:0 0 20px;font-weight:800}
+.forms-hero .forms-intro{max-width:680px;margin:auto;color:#547079;line-height:1.75;font-size:17px}
+.forms-content{padding-top:55px;padding-bottom:65px}
+.forms-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}
+.forms-card{border:1px solid #dbe6e8;border-radius:17px;overflow:hidden;background:#fff;box-shadow:0 6px 22px #10383b0b;display:flex;flex-direction:column}
+.forms-card-head{min-height:160px;padding:28px;display:flex;align-items:center;gap:20px;color:#fff;background:linear-gradient(125deg,var(--form-a),var(--form-b))}
+.forms-symbol{width:70px;height:78px;flex-shrink:0;background:#ffffffeb;border-radius:12px;display:grid;place-items:center;color:var(--form-a)}
+.forms-symbol svg{width:39px;height:43px}
+.forms-card-head h2{font-size:21px;line-height:1.25;margin:0;color:#fff;font-weight:750}
+.forms-card-body{padding:24px;display:flex;flex:1;flex-direction:column;gap:20px}
+.forms-card-body p{color:#536e74;line-height:1.6;font-size:15px;margin:0;flex:1}
+.forms-actions{display:flex;gap:10px;flex-wrap:wrap}
+.forms-btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 15px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:800;transition:transform .2s,filter .2s}
+.forms-btn:hover{transform:translateY(-2px);filter:brightness(.96)}
+.forms-btn-primary{background:#007483;color:#fff}
+.forms-btn-secondary{border:1px solid #a7cbd0;color:#006c7a;background:#fff}
+.forms-note{background:#f3f9fa;border-left:4px solid #007b89;border-radius:8px;padding:20px 23px;margin:35px 0 0;color:#425d64;line-height:1.7}
+.forms-note strong{color:#143c40}
+.forms-nav-active{font-weight:700}
+@media(max-width:940px){.forms-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.forms-grid{grid-template-columns:1fr}.forms-card-head{min-height:135px}.forms-hero{padding:45px 18px}.forms-content{padding-top:35px}}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="container header-container">
+    <a href="index.html" class="logo"><img src="img/ASADA.png" alt="ASADA Tronadora"></a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="index.html" data-es="Inicio" data-en="Home">Inicio</a>
+      <a href="nosotros.html" data-es="Nosotros" data-en="About us">Nosotros</a>
+      <a href="servicios.html" data-es="Servicios" data-en="Services">Servicios</a>
+      <a href="mision.html" data-es="Misión" data-en="Mission">Misión</a>
+      <a href="vision.html" data-es="Visión" data-en="Vision">Visión</a>
+      <a href="normativas.html">Normativas</a>
+<a href="formulario.html">Formularios</a>
+<a href="contacto.html">Contacto</a>
+    </nav>
+    <div class="language-switch" role="group" aria-label="Idioma / Language">
+
+  <button type="button"
+          class="language-btn"
+          data-lang="es"
+          aria-pressed="true">
+    <img src="https://flagcdn.com/w40/cr.png"
+         alt="" width="24" height="16">
+    ES
+  </button>
+
+  <button type="button"
+          class="language-btn"
+          data-lang="en"
+          aria-pressed="false">
+    <img src="https://flagcdn.com/w40/us.png"
+         alt="" width="24" height="16">
+    EN
+  </button>
+
+</div>
+</header>
+<main>
+  <section class="forms-hero">
+    <p class="forms-kicker">ASADA TRONADORA</p>
+    <h1 data-es="Formularios descargables" data-en="Downloadable forms">Formularios descargables</h1>
+    <p class="forms-intro" data-es="Encuentre los formularios disponibles para sus trámites. Puede consultarlos en línea o descargarlos en formato PDF." data-en="Find the available forms for your requests. View them online or download them as PDF files.">Encuentre los formularios disponibles para sus trámites. Puede consultarlos en línea o descargarlos en formato PDF.</p>
+  </section>
+  <section class="container forms-content" aria-label="Formularios PDF">
+    <div class="forms-grid" id="forms-cards"></div>
+    
+  </section>
+</main>
+<footer class="footer"><div class="container footer-content"><p>© 2027 ASADA Tronadora</p><p>Tronadora, Tilarán, Guanacaste, Costa Rica</p></div></footer>
+<script>
+/* Mantener estos nombres EXACTOS si así se llaman tus PDF dentro de /formularios */
+const forms = [
+  {file:'Afiliacion.pdf',es:'Solicitud de afiliación',en:'Membership application',descEs:'Formulario para solicitar la afiliación a la asociación.',descEn:'Form to apply for association membership.',a:'#174B59',b:'#286F7B'},
+  {file:'servicio-existente.pdf',es:'Constancia de servicio existente',en:'Existing service certificate',descEs:'Solicitud de constancia de un servicio existente.',descEn:'Request for certification of an existing service.',a:'#315B79',b:'#527E9A'},
+  {file:'Cambio-titular.pdf',es:'Cambio de nombre del titular',en:'Service account holder name change',descEs:'Solicitud para cambiar el nombre del titular del servicio.',descEn:'Request to change the name of the service account holder.',a:'#625681',b:'#8977A4'},
+  {file:'nuevo-servicio.pdf',es:'Solicitud de conexión de nuevo servicio',en:'New service connection application',descEs:'Formulario para solicitar una conexión de servicio.',descEn:'Form to request a new water service connection.',a:'#28746A',b:'#45A08F'},
+  {file:'disponibilidad.pdf',es:'Constancia de disponibilidad de servicios',en:'Service availability certificate',descEs:'Solicitud de constancia de disponibilidad de servicios.',descEn:'Request for a service availability certificate.',a:'#526A46',b:'#81946B'}
+];
+const formIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h8l5 5v15H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><path d="M14 2v6h5M8 12h8M8 16h8M8 20h6"/></svg>';
+function renderForms(lang){
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-es][data-en]').forEach(el=>el.textContent=el.dataset[lang]);
+  document.querySelectorAll('.language-btn[data-lang]').forEach(btn=>{const active=btn.dataset.lang===lang;btn.classList.toggle('active',active);btn.setAttribute('aria-pressed',String(active));});
+  document.getElementById('forms-cards').innerHTML=forms.map(f=>{
+    const url='formularios/'+encodeURIComponent(f.file);
+    return `<article class="forms-card" style="--form-a:${f.a};--form-b:${f.b}"><div class="forms-card-head"><div class="forms-symbol">${formIcon}</div><h2>${f[lang]}</h2></div><div class="forms-card-body"><p>${lang==='en'?f.descEn:f.descEs}</p><div class="forms-actions"><a class="forms-btn forms-btn-secondary" href="${url}" target="_blank" rel="noopener noreferrer">${lang==='en'?'View PDF':'Ver PDF'}</a><a class="forms-btn forms-btn-primary" href="${url}" download>${lang==='en'?'Download form':'Descargar formulario'}</a></div></div></article>`;
+  }).join('');
+}
+const storedLang=localStorage.getItem('asadaIdioma')||localStorage.getItem('idioma')||'es';
+renderForms(storedLang==='en'?'en':'es');
+document.querySelectorAll('.language-btn[data-lang]').forEach(btn=>btn.addEventListener('click',()=>{
+  const lang=btn.dataset.lang;
+  localStorage.setItem('asadaIdioma',lang);
+  localStorage.setItem('idioma',lang);
+  renderForms(lang);
+}));
+</script>
+
+<!-- SONIDO RELAJANTE DEL AGUA -->
+<audio id="sonidoAgua" src="audio/audio/agua-relajante.mp3" loop preload="none"></audio>
+
+<button id="botonAgua" type="button" aria-label="Activar sonido del agua" title="Activar sonido del agua">
+  🎵
+</button>
+
+<style>
+  #botonAgua {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #006d77;
+    color: white;
+    border: 2px solid white;
+    font-size: 26px;
+    cursor: pointer;
+    z-index: 9999;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s, background 0.3s;
+  }
+
+  #botonAgua:hover {
+    transform: scale(1.1);
+  }
+
+  #botonAgua.activo {
+    background: #00a896;
+  }
+</style>
+
+<script>
+  (() => {
+    const audio = document.getElementById("sonidoAgua");
+    const boton = document.getElementById("botonAgua");
+
+    boton.addEventListener("click", async () => {
+      if (audio.paused) {
+        try {
+          audio.volume = 0.35;
+          await audio.play();
+          boton.textContent = "🔊";
+          boton.classList.add("activo");
+          boton.setAttribute("aria-label", "Silenciar sonido del agua");
+          boton.title = "Silenciar sonido del agua";
+        } catch (error) {
+          console.error("No se pudo reproducir el sonido:", error);
+        }
+      } else {
+        audio.pause();
+        boton.textContent = "🎵";
+        boton.classList.remove("activo");
+        boton.setAttribute("aria-label", "Activar sonido del agua");
+        boton.title = "Activar sonido del agua";
+      }
+    });
+  })();
+</script>
+
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script>
+  lucide.createIcons();
+</script>
+
+<a
+  href="https://wa.me/50687280715?text=Hola%2C%20necesito%20informaci%C3%B3n%20de%20ASADA%20Tronadora."
+  class="whatsapp-flotante"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Contactar a ASADA Tronadora por WhatsApp"
+  title="Escríbanos por WhatsApp"
+>
+  <svg viewBox="0 0 32 32" aria-hidden="true">
+    <path fill="currentColor" d="M16 .8A15.2 15.2 0 0 0 2.9 23.7L.8 31.2l7.7-2A15.2 15.2 0 1 0 16 .8Zm0 27.6c-2.3 0-4.6-.6-6.5-1.8l-.5-.3-4.5 1.2 1.2-4.4-.3-.5A12.5 12.5 0 1 1 16 28.4Zm6.9-9.4c-.4-.2-2.2-1.1-2.6-1.2-.3-.1-.6-.2-.8.2-.3.4-1 1.2-1.2 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7.4-.7c.1-.2 0-.5 0-.7l-1.2-2.9c-.3-.7-.6-.6-.8-.6h-.7c-.3 0-.7.1-1.1.5-.4.4-1.4 1.4-1.4 3.3s1.4 3.8 1.6 4.1c.2.3 2.7 4.2 6.6 5.8.9.4 1.6.6 2.1.7.9.3 1.8.2 2.5.1.8-.1 2.2-.9 2.5-1.8.3-.9.3-1.7.2-1.8-.1-.2-.4-.3-.8-.5Z"/>
+  </svg>
+</a>
+
+<script src="js/traducciones.js"></script>
+
+
+</body>
+</html>
