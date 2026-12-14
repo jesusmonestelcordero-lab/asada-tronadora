@@ -1,0 +1,76 @@
+/* Selector bilingüe: estilos aislados para no alterar el diseño existente */
+.header-container { flex-wrap: wrap; }
+.language-switch { display: inline-flex; align-items: center; gap: 4px; padding: 4px; border: 1px solid #c8e3e4; background: #f1f8f8; border-radius: 999px; margin: 0 auto 10px; }
+.language-btn { border: 0; border-radius: 999px; background: transparent; color: #19545b; padding: 8px 12px; font-weight: 700; cursor: pointer; white-space: nowrap; font-size: 13px; }
+.language-btn[aria-pressed="true"] { background: #006d77; color: white; box-shadow: 0 2px 8px rgba(0, 109, 119, .2); }
+.language-btn:hover { outline: 1px solid #70b9c1; }
+@media (max-width: 950px) { .language-switch { margin: 0 auto 10px; } }
+@media (max-width: 680px) { .language-switch { margin: 0 auto; } }
+
+
+/* SELECTOR DE IDIOMAS JUNTO AL MENÚ */
+
+.header-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-container .nav {
+    margin-left: auto;
+}
+
+.header-container .language-switch {
+    flex-shrink: 0;
+}
+
+@media (max-width: 1100px) {
+    .header-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header-container .nav {
+        margin-left: 0;
+        justify-content: center;
+    }
+}
+
+
+/* Selector de idiomas con banderas */
+.language-switch {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.language-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.language-btn[aria-pressed="true"] {
+  background: #007483;
+  color: #ffffff;
+}
+
+
+.language-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.language-btn img {
+  width: 24px;
+  height: 16px;
+  object-fit: cover;
+  border-radius: 2px;
+  flex-shrink: 0;
+}

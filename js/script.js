@@ -273,3 +273,56 @@ if (formulario) {
     });
 
 }
+
+
+
+
+/* =====================================
+   ANIMACIÓN DE LA GOTA ASADA
+   MOSTRAR SOLO AL REFRESCAR LA PÁGINA
+===================================== */
+
+(function () {
+
+    const loader = document.getElementById("asada-loader");
+
+    // Si esta página no tiene animación, no hacer nada
+    if (!loader) return;
+
+    // Detectar cómo se abrió la página
+    const navegacion = performance.getEntriesByType("navigation")[0];
+
+    // La animación solo aparece al refrescar
+    const esRecarga = navegacion &&
+        navegacion.type === "reload";
+
+    // Si entró normalmente o desde otra página,
+    // eliminar inmediatamente la animación
+    if (!esRecarga) {
+        loader.remove();
+        return;
+    }
+
+    // Respetar preferencias de accesibilidad
+    const reducirMovimiento = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    if (reducirMovimiento) {
+        loader.remove();
+        return;
+    }
+
+    // Mostrar la animación durante 2.1 segundos
+    window.setTimeout(function () {
+
+        loader.classList.add("ocultar");
+
+        // Eliminar después del desvanecimiento
+        window.setTimeout(function () {
+            loader.remove();
+        }, 650);
+
+    }, 2100);
+
+})();
